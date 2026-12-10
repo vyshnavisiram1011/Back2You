@@ -61,12 +61,3 @@ Back2You/
 ---
 
 
-
-
-
-
-### 1:35 – 2:00 | Recovery Pass & Physical Handoff
-1. Click **"Open Recovery Pass & OTP →"**.
-2. Show the 4-stage pipeline (`Reported` → `Matched` → `Verified` → `Recovered`), assigned campus desk (*Student Union Welcome Desk* or *Main Library Security Desk*), and 6-digit OTP.
-3. Click **"Confirm Handoff"** to mark both items **`RECOVERED`** in `server/data/db.json`.
-4. Click **"Reset Demo"** in the top-right header anytime to restore the clean pre-seeded state.
