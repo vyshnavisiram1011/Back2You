@@ -2,7 +2,7 @@ import { GoogleGenAI, Type } from "@google/genai";
 import { ADJACENT_ZONES, getPickupDesk } from "./store.js";
 
 const MODEL_NAME = "gemini-2.5-flash";
-const GEMINI_TIMEOUT_MS = 10000;
+const GEMINI_TIMEOUT_MS = 7500;
 
 function getGeminiClient() {
   const apiKey = (process.env.GEMINI_API_KEY || "").trim();
